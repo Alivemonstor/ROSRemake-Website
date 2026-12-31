@@ -347,7 +347,7 @@ dt {
 
 .launcherWindows {
   display: grid;
-  grid-template-columns: .693fr 1fr;
+  grid-template-columns: 1fr 1fr;
   gap: 24px;
   margin-top: 40px;
 }
@@ -431,21 +431,115 @@ footer a {
   white-space: nowrap;
 }
 
-@media (max-width: 760px) {
-  section:not(.hero) {
-    padding-top: 60px;
+.skipLink:hover,
+.skipLink:focus {
+  color: #131415;
+}
+
+.preview {
+  display: block;
+  cursor: zoom-in;
+}
+
+.launcherWindows figcaption {
+  text-wrap: balance;
+}
+
+.textLink time {
+  display: block;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.mobileLinks {
+  display: none;
+}
+
+.views {
+  display: flex;
+  justify-content: center;
+  margin-top: 14px;
+  gap: 4px;
+}
+
+.views button,
+.mobileLinks button {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  font: inherit;
+  font-size: 14px;
+  min-height: 44px;
+  padding: 0 clamp(6px, 2vw, 16px);
+  cursor: pointer;
+}
+
+.views button[aria-pressed="true"],
+.mobileLinks button[aria-expanded="true"] {
+  background: var(--gold);
+  color: #131415;
+}
+
+button:hover {
+  border-color: var(--gold);
+}
+
+button:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+
+@media (max-width: 900px) {
+  .siteHeader nav {
+    flex-wrap: wrap;
+    padding: 8px 0;
+  }
+
+  .mobileLinks {
+    display: flex;
+    align-items: center;
+    gap: clamp(8px, 3vw, 20px);
+    font-size: 14px;
+  }
+
+  .siteHeader a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .navLinks,
+  .navLinks a[href="#progress"],
+  .navLinks a[href="#requirements"] {
+    display: none;
+  }
+
+  .navLinks.open {
+    display: grid;
+    width: 100%;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 16px;
+    border-top: 1px solid var(--line);
+    margin-top: 8px;
+  }
+}
+
+@media (max-width: 500px) {
+  .brand b {
+    position: absolute;
+    clip-path: inset(50%);
   }
 
   .siteHeader nav {
-    flex-direction: column;
-    gap: 12px;
-    padding: 14px 0;
+    width: 94%;
   }
+}
 
-  .navLinks {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 6px 18px;
+@media (max-width: 760px) {
+  section:not(.hero) {
+    padding-top: 60px;
   }
 
   .heroImage {

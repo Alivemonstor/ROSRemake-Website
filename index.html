@@ -29,7 +29,12 @@
         <svg width="36" height="36" viewBox="-20 -20 40 40" fill="none" stroke="url(#brandSplit)" aria-hidden="true"><defs><linearGradient id="brandSplit" gradientUnits="userSpaceOnUse" x1="-20" y1="0" x2="20" y2="0"><stop offset=".5" stop-color="#77809a"/><stop offset=".5" stop-color="#efcc87"/></linearGradient></defs><circle r="18"/><circle r="14" stroke-dasharray="12.66 2" stroke-dashoffset="-1" stroke-width="4"/><path d="M0 -14V14M-12 -7L12 7M-12 7L12 -7" stroke-width="4"/><circle r="6" fill="#080b11" stroke-width="2"/></svg>
         <b>ROS<span>Remake</span></b>
       </a>
-      <div class="navLinks">
+      <div class="mobileLinks">
+        <a href="#progress">Progress</a>
+        <a href="#requirements">Requirements</a>
+        <button type="button" aria-controls="sections" aria-expanded="false">Menu</button>
+      </div>
+      <div class="navLinks" id="sections">
         <a href="#compare">Comparison</a>
         <a href="#features">Features</a>
         <a href="#launcher">Launcher</a>
@@ -48,7 +53,7 @@
         <p class="heroText">A fan remaster of the 2005 PlayStation 2 game, built for Windows with sharper graphics, widescreen and mods.</p>
         <div class="heroActions">
           <a class="button" href="#compare">Compare graphics</a>
-          <a class="textLink" href="#progress">See the progress</a>
+          <a class="textLink" href="#progress">Development updates <time datetime="2026-12-31">31 Dec 2026</time></a>
         </div>
         <p class="status">In development. There is no public build yet.</p>
       </div>
@@ -57,7 +62,7 @@
     <section id="compare" class="wrap">
       <div class="sectionHeading">
         <h2>Original vs. remastered</h2>
-        <p>Drag the divider on each scene. The original fills a 4:3 screen, while the remaster shows a wider view with sharper detail, reflections and new lighting. The shots were taken separately, so positions can differ a little.</p>
+        <p>Drag the divider to compare the same moment in each mode. The original uses a 4:3 frame. The remaster widens the view and adds sharper detail, reflections and new lighting.</p>
       </div>
       <div class="comparisons">
         <figure>
@@ -69,6 +74,11 @@
             <span class="divider" aria-hidden="true"></span>
             <input class="comparisonSlider" type="range" min="0" max="100" value="50" aria-label="Mission 1: Rescue Over Coruscant: percentage of original image shown">
           </div>
+          <div class="views" role="group" aria-label="Comparison view">
+            <button type="button" value="100">Original</button>
+            <button type="button" value="50" aria-pressed="true">Split</button>
+            <button type="button" value="0">Remastered</button>
+          </div>
           <figcaption>Mission 1: Rescue Over Coruscant</figcaption>
         </figure>
         <figure>
@@ -79,6 +89,11 @@
             <span class="tag tagRight">Remastered</span>
             <span class="divider" aria-hidden="true"></span>
             <input class="comparisonSlider" type="range" min="0" max="100" value="50" aria-label="Mission 4: Settling the Score: percentage of original image shown">
+          </div>
+          <div class="views" role="group" aria-label="Comparison view">
+            <button type="button" value="100">Original</button>
+            <button type="button" value="50" aria-pressed="true">Split</button>
+            <button type="button" value="0">Remastered</button>
           </div>
           <figcaption>Mission 4: Settling the Score</figcaption>
         </figure>
@@ -110,7 +125,7 @@
       <div class="featureGroup">
         <h3>Playing</h3>
         <dl>
-          <div><dt>Eight save slots</dt><dd>Save anywhere and pick up from a preview picture. The game's own saves work too, with automatic backups.</dd></div>
+          <div><dt>Game saves</dt><dd>Save in the game menu. The launcher lists your saves and keeps automatic backups.</dd></div>
           <div><dt>Two players</dt><dd>Versus duels on one PC. Online versus and co-op are experimental.</dd></div>
           <div><dt>Controllers</dt><dd>Keyboard, Xbox and PlayStation controllers, with button icons that match what you use. PlayStation controllers still need testing on real hardware.</dd></div>
         </dl>
@@ -120,20 +135,20 @@
     <section id="launcher" class="wrap">
       <div class="sectionHeading">
         <h2>One launcher for everything</h2>
-        <p>Point it at your disc image and BIOS, then press Play. Your settings, saves and mods are all in the same place.</p>
+        <p>Choose your game ISO and 4 MB PS2 BIOS, then press Play. Open any preview for a full-size view.</p>
       </div>
       <div class="launcherIntro">
-        <img src="images/launcher-main.webp" width="962" height="338" loading="lazy" alt="The ROSRemake launcher with the game selected and the Remastered switch on">
+        <a class="preview" href="images/launcher-main.jpg"><img src="images/launcher-main.jpg" width="1160" height="640" loading="lazy" alt="The launcher with Play, a save preview and shortcuts to the current configuration"></a>
         <ul>
-          <li>Switch between the remastered and original look with one button</li>
-          <li>Continue from your newest save</li>
+          <li>Switch between Original and Remastered beside Play</li>
+          <li>Review your saves, then press Play and choose Load Game</li>
           <li>Host or join an online game (experimental)</li>
-          <li>Install mods and choose their order</li>
+          <li>Open graphics, mod and controller settings from the home screen</li>
         </ul>
       </div>
       <div class="launcherWindows">
-        <figure><img src="images/launcher-graphics.webp" width="562" height="532" loading="lazy" alt="Graphics settings with quality and frame rate options"><figcaption>Graphics settings, with recommendations for your PC</figcaption></figure>
-        <figure><img src="images/launcher-controllers.webp" width="943" height="619" loading="lazy" alt="Controller settings listing keyboard and controller buttons"><figcaption>Every button can be changed, for keyboard and controller</figcaption></figure>
+        <figure><a class="preview" href="images/launcher-graphics.jpg"><img src="images/launcher-graphics.jpg" width="1160" height="800" loading="lazy" alt="Graphics settings with quality and frame rate options"></a><figcaption>Recommended graphics settings</figcaption></figure>
+        <figure><a class="preview" href="images/launcher-controllers.jpg"><img src="images/launcher-controllers.jpg" width="1160" height="800" loading="lazy" alt="Controller settings listing keyboard and controller buttons"></a><figcaption>Keyboard and controller bindings</figcaption></figure>
       </div>
     </section>
 
@@ -191,7 +206,7 @@
       </div>
       <dl class="requirements">
         <div><dt>Game</dt><dd>A disc image made from your own PS2 copy of Revenge of the Sith</dd></div>
-        <div><dt>BIOS</dt><dd>A BIOS dumped from your own PlayStation 2</dd></div>
+        <div><dt>BIOS</dt><dd>A 4 MB BIOS dumped from your own PlayStation 2</dd></div>
         <div><dt>System</dt><dd>64-bit Windows with the .NET 10 Desktop Runtime</dd></div>
         <div><dt>Graphics</dt><dd>A graphics card with Vulkan support. Ray tracing needs a card that supports Vulkan ray queries.</dd></div>
       </dl>
