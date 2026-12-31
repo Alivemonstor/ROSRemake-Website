@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ROSRemake - Revenge of the Sith for PC</title>
+  <meta name="description" content="A fan remaster of the 2005 PlayStation 2 game Star Wars: Episode III - Revenge of the Sith for Windows. Compare original and remastered gameplay and follow its progress.">
+  <meta name="theme-color" content="#080b11">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ROSRemake - Revenge of the Sith for PC">
+  <meta property="og:description" content="A fan remaster of the 2005 PlayStation 2 game, in development for Windows.">
+  <meta property="og:image" content="images/social.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skipLink" href="#main">Skip to content</a>
+
+  <header class="siteHeader">
+    <nav class="wrap" aria-label="Main">
+      <a href="#top" class="brand">
+        <svg width="36" height="36" viewBox="-20 -20 40 40" fill="none" stroke="currentColor" aria-hidden="true"><circle r="18"/><circle r="14" stroke-dasharray="12.66 2" stroke-width="4"/><path d="M0 -14V14M-12 -7L12 7M-12 7L12 -7" stroke-width="4"/><circle r="6" fill="#080b11" stroke-width="2"/></svg>
+        <b>ROS<span>Remake</span></b>
+      </a>
+      <div class="navLinks">
+        <a href="#compare">Comparison</a>
+        <a href="#features">Features</a>
+        <a href="#progress">Progress</a>
+        <a href="#requirements">Requirements</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <img class="heroImage" src="images/hero.webp" width="1067" height="470" alt="Obi-Wan facing Count Dooku in the throne room, captured from ROSRemake" fetchpriority="high">
+      <div class="wrap heroContent">
+        <h1>Revenge<br><em>of the</em> Sith</h1>
+        <p class="heroText">A fan remaster of the 2005 PlayStation 2 game, built for Windows with sharper graphics, widescreen and mods.</p>
+        <div class="heroActions">
+          <a class="button" href="#compare">Compare graphics</a>
+          <a class="textLink" href="#progress">See the progress</a>
+        </div>
+        <p class="status">In development. There is no public build yet.</p>
+      </div>
+    </section>
+
+    <section id="compare" class="wrap">
+      <div class="sectionHeading">
+        <h2>Original vs. remastered</h2>
+        <p>Drag the divider on each scene. The original fills a 4:3 screen, while the remaster shows a wider view with sharper detail, reflections and new lighting. The shots were taken separately, so positions can differ a little.</p>
+      </div>
+      <div class="comparisons">
+        <figure>
+          <div class="comparison">
+            <img src="images/hangar-enhanced.webp" width="1920" height="1080" alt="Remastered hangar scene in widescreen">
+            <img class="comparisonOriginal" src="images/hangar-original.webp" width="1920" height="1080" alt="Original hangar scene in 4:3">
+            <span class="tag">Original</span>
+            <span class="tag tagRight">Remastered</span>
+            <span class="divider" aria-hidden="true"></span>
+            <input class="comparisonSlider" type="range" min="0" max="100" value="50" aria-label="Mission 1: Rescue Over Coruscant: percentage of original image shown">
+          </div>
+          <figcaption>Mission 1: Rescue Over Coruscant</figcaption>
+        </figure>
+        <figure>
+          <div class="comparison">
+            <img src="images/throne-enhanced.webp" width="1920" height="1080" loading="lazy" alt="Remastered throne room duel in widescreen">
+            <img class="comparisonOriginal" src="images/throne-original.webp" width="1920" height="1080" loading="lazy" alt="Original throne room duel in 4:3">
+            <span class="tag">Original</span>
+            <span class="tag tagRight">Remastered</span>
+            <span class="divider" aria-hidden="true"></span>
+            <input class="comparisonSlider" type="range" min="0" max="100" value="50" aria-label="Mission 4: Settling the Score: percentage of original image shown">
+          </div>
+          <figcaption>Mission 4: Settling the Score</figcaption>
+        </figure>
+      </div>
+      <p class="comparisonNote">In the game, F12 switches between the two looks.</p>
+    </section>
+
+    <section id="features" class="wrap">
+      <div class="sectionHeading">
+        <h2>What it adds</h2>
+      </div>
+      <div class="featureGroup">
+        <h3>Graphics</h3>
+        <dl>
+          <div><dt>Up to 4x resolution</dt><dd>The game is drawn again at a higher resolution, not stretched. 3x covers a 1080p display.</dd></div>
+          <div><dt>Widescreen</dt><dd>A wider view of each scene, with the interface kept in proportion.</dd></div>
+          <div><dt>30, 60 or 120 FPS targets</dt><dd>Change the target while you play.</dd></div>
+          <div><dt>Ray tracing (experimental)</dt><dd>Floor reflections, shadows and light cast by lightsabers on supported graphics cards.</dd></div>
+        </dl>
+      </div>
+      <div class="featureGroup">
+        <h3>Mods</h3>
+        <dl>
+          <div><dt>Install from a zip</dt><dd>Drop a mod into the launcher, turn it on or off, and set which one takes priority.</dd></div>
+          <div><dt>Textures and models</dt><dd>Replace or recolour textures, and swap in your own 3D shapes.</dd></div>
+          <div><dt>Remaster your own disc</dt><dd>The launcher can build a sharpened texture pack from your copy of the game.</dd></div>
+        </dl>
+      </div>
+      <div class="featureGroup">
+        <h3>Playing</h3>
+        <dl>
+          <div><dt>Eight save slots</dt><dd>Save anywhere and pick up from a preview picture. The game's own saves work too, with automatic backups.</dd></div>
+          <div><dt>Two players</dt><dd>Versus duels on one PC. Online versus and co-op are experimental.</dd></div>
+          <div><dt>Controllers</dt><dd>Keyboard, Xbox and PlayStation controllers, with button icons that match what you use. PlayStation controllers still need testing on real hardware.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="gallery" class="wrap">
+      <div class="sectionHeading">
+        <h2>From the campaign</h2>
+        <p>Development captures from ROSRemake.</p>
+      </div>
+      <div class="gallery">
+        <figure><img src="images/mission-9.webp" width="1067" height="600" loading="lazy" alt="Obi-Wan fighting General Grievous"><figcaption>Mission 9: Showdown with Grievous</figcaption></figure>
+        <figure><img src="images/mission-8.webp" width="1067" height="600" loading="lazy" alt="Obi-Wan surrounded by droids in the Utapau control room"><figcaption>Mission 8: The Cavalry Arrives</figcaption></figure>
+        <figure><img src="images/mission-6.webp" width="1067" height="600" loading="lazy" alt="A fight on the cruiser bridge lit by green panels"><figcaption>Mission 6: The General's Right Hand</figcaption></figure>
+        <figure><img src="images/mission-13.webp" width="1067" height="600" loading="lazy" alt="Obi-Wan in a Utapau hall during Order 66"><figcaption>Mission 13: Attack of the Clones</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="progress" class="wrap">
+      <div class="sectionHeading">
+        <h2>Where it stands</h2>
+        <p>Last updated 31 December 2026.</p>
+      </div>
+      <div class="progressLists">
+        <div>
+          <h3>Working</h3>
+          <ul>
+            <li>All 17 story missions start and run in automated tests</li>
+            <li>Logos and movies play</li>
+            <li>In-game saves can be created, loaded, overwritten and deleted</li>
+            <li>Versus duels with both players on one keyboard</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Still to do</h3>
+          <ul>
+            <li>Play the full campaign by hand</li>
+            <li>Hold 60 FPS through the heaviest fights</li>
+            <li>Test online co-op between two separate PCs</li>
+            <li>Test more controllers on real hardware</li>
+          </ul>
+        </div>
+      </div>
+      <h3 class="updatesHeading">Recent changes</h3>
+      <ol class="updates">
+        <li><time datetime="2026-12-31">31 Dec</time><span>Movies take less processing time to play.</span></li>
+        <li><time datetime="2026-12-30">30 Dec</time><span>Loading a save while playing no longer slows the game down.</span></li>
+        <li><time datetime="2026-12-29">29 Dec</time><span>Fixed stalls at the title screen and mission starts. Button icons now follow the device you use.</span></li>
+        <li><time datetime="2026-12-28">28 Dec</time><span>Improved speed at 3x resolution and extended the remastered effects.</span></li>
+      </ol>
+    </section>
+
+    <section id="requirements" class="wrap">
+      <div class="sectionHeading">
+        <h2>What you will need</h2>
+        <p>ROSRemake does not include the game or any PlayStation 2 system files.</p>
+      </div>
+      <dl class="requirements">
+        <div><dt>Game</dt><dd>A disc image made from your own PS2 copy of Revenge of the Sith</dd></div>
+        <div><dt>BIOS</dt><dd>A BIOS dumped from your own PlayStation 2</dd></div>
+        <div><dt>System</dt><dd>64-bit Windows with the .NET 10 Desktop Runtime</dd></div>
+        <div><dt>Graphics</dt><dd>A graphics card with Vulkan support. Ray tracing needs a card that supports Vulkan ray queries.</dd></div>
+      </dl>
+    </section>
+
+    <section id="faq" class="wrap">
+      <div class="sectionHeading">
+        <h2>Questions</h2>
+      </div>
+      <div class="questions">
+        <details><summary>When can I play it?</summary><p>There is no release date yet. The progress section above lists what still needs work.</p></details>
+        <details><summary>Is this a remake or an emulator?</summary><p>It runs the original game inside a custom PlayStation 2 emulator written in C#, then improves how the game is drawn. The levels, combat and story are the original ones.</p></details>
+        <details><summary>Can I keep the original look?</summary><p>Yes. One switch turns off every visual improvement and mod, and remembers your choices for when you turn them back on.</p></details>
+        <details><summary>Does it run other PS2 games?</summary><p>It is built and tested for Revenge of the Sith only.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>Unofficial fan project. Not affiliated with Lucasfilm, Disney or Sony.</span>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>
