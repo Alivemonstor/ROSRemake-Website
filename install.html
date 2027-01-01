@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to install - ROSRemake</title>
+  <meta name="description" content="Step by step: set up the launcher, add your copy of Revenge of the Sith, and install mods from a zip file.">
+  <meta name="theme-color" content="#080b11">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="How to install - ROSRemake">
+  <meta property="og:description" content="Set up the launcher, add your game and install mods, step by step.">
+  <meta property="og:url" content="https://rosremake.dev/install">
+  <meta property="og:image" content="https://rosremake.dev/images/social.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://rosremake.dev/install">
+  <link rel="icon" type="image/png" href="/images/favicon.png">
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skipLink" href="#main">Skip to content</a>
+
+  <header class="siteHeader">
+    <nav class="wrap" aria-label="Main">
+      <a href="/" class="brand">
+        <svg width="36" height="36" viewBox="-20 -20 40 40" fill="none" stroke="url(#brandSplit)" aria-hidden="true"><defs><linearGradient id="brandSplit" gradientUnits="userSpaceOnUse" x1="-20" y1="0" x2="20" y2="0"><stop offset=".5" stop-color="#77809a"/><stop offset=".5" stop-color="#efcc87"/></linearGradient></defs><circle r="18"/><circle r="14" stroke-dasharray="12.66 2" stroke-dashoffset="-1" stroke-width="4"/><path d="M0 -14V14M-12 -7L12 7M-12 7L12 -7" stroke-width="4"/><circle r="6" fill="#080b11" stroke-width="2"/></svg>
+        <b>ROS<span>Remake</span></b>
+      </a>
+      <div class="mobileLinks">
+        <a href="/">Home</a>
+        <a href="#mods">Mods</a>
+        <button type="button" aria-controls="sections" aria-expanded="false">Menu</button>
+      </div>
+      <div class="navLinks" id="sections">
+        <a href="/#compare">Comparison</a>
+        <a href="/#features">Features</a>
+        <a href="/#launcher">Launcher</a>
+        <a href="/#progress">Progress</a>
+        <a href="/#requirements">Requirements</a>
+        <a href="/#faq">FAQ</a>
+        <a href="/install" aria-current="page">Install</a>
+        <a href="https://discord.gg/suM4QJ9Rt4">Discord</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="wrap">
+      <div class="sectionHeading">
+        <h1 class="pageTitle">How to install</h1>
+        <p>Set up the launcher once, add your own copy of the game, then add mods if you like.</p>
+        <p class="notice">There is no public build yet, so there is nothing to download today. This page shows how installing works. News about builds is posted on <a class="textLink" href="https://discord.gg/suM4QJ9Rt4">Discord</a>.</p>
+      </div>
+      <ol class="jumps">
+        <li><a href="#launcher">Set up the launcher</a></li>
+        <li><a href="#sith">Add Revenge of the Sith</a></li>
+        <li><a href="#mods">Install mods</a></li>
+      </ol>
+    </section>
+
+    <section id="before" class="wrap">
+      <div class="sectionHeading">
+        <h2>Before you start</h2>
+        <p>You need your own copy of the game. No game files or PlayStation 2 system files are included, and please do not ask for them on Discord.</p>
+      </div>
+      <dl class="requirements">
+        <div><dt>Your PC</dt><dd>64-bit Windows, a graphics card with Vulkan, and the <a class="textLink" href="https://dotnet.microsoft.com/download/dotnet/10.0">.NET 10 Desktop Runtime</a> (x64)</dd></div>
+        <div><dt>Your game</dt><dd>A disc image (.iso) of your own PS2 disc, and the 4 MB BIOS of your own PlayStation 2</dd></div>
+      </dl>
+    </section>
+
+    <section id="launcher" class="wrap">
+      <div class="sectionHeading"><h2>1. Set up the launcher</h2></div>
+      <div class="guide">
+        <ol class="steps">
+          <li><b>Unzip the launcher</b> into a folder of its own, such as <code>C:\Games\SWRemastered</code>. Do not use Program Files: Windows stops programs from saving there.</li>
+          <li><b>Open <code>SWRemastered.exe</code>.</b> Windows may warn that it does not know the program, because it is not signed. Choose <b>More info</b>, then <b>Run anyway</b>, but only if you got it from a link on our Discord.</li>
+          <li><b>Choose Open Remasters folder</b> at the top. This is where the game goes.</li>
+          <li><b>Unzip ROSRemake into that folder.</b> It must look like this, without a second folder of the same name inside:
+<pre>Remasters
+└─ ROSRemake
+   └─ ROSRemake.exe</pre></li>
+          <li><b>Go back to the launcher.</b> The game appears by itself within a second.</li>
+        </ol>
+        <a class="preview" href="/images/install-library.jpg"><img src="/images/install-library.jpg" width="1160" height="640" alt="The launcher's library with Revenge of the Sith installed"></a>
+      </div>
+    </section>
+
+    <section id="sith" class="wrap">
+      <div class="sectionHeading"><h2>2. Add Revenge of the Sith</h2></div>
+      <div class="guide">
+        <ol class="steps">
+          <li><b>Open Revenge of the Sith</b> in the library.</li>
+          <li><b>Choose your game.</b> Press <b>Choose game...</b> and pick your <code>.iso</code>, or drop it on the window.</li>
+          <li><b>Choose your BIOS.</b> Press <b>Choose BIOS...</b> and pick the 4 MB file.</li>
+          <li><b>Choose Original or Remastered</b>, then press <b>Play</b>. In the game, F12 switches between the two looks.</li>
+        </ol>
+        <a class="preview" href="/images/install-files.jpg"><img src="/images/install-files.jpg" width="1160" height="340" loading="lazy" alt="The page that asks for the game disc image and the PS2 BIOS"></a>
+      </div>
+    </section>
+
+    <section id="mods" class="wrap">
+      <div class="sectionHeading">
+        <h2>3. Install mods</h2>
+        <p>Mods are zip files that change textures, 3D shapes or game values.</p>
+      </div>
+      <div class="guide">
+        <ol class="steps">
+          <li><b>Download the mod as a <code>.zip</code></b> and leave it zipped. Other kinds, such as <code>.rar</code> or <code>.7z</code>, have to be unpacked and zipped again first.</li>
+          <li><b>Open Revenge of the Sith, then Mods.</b></li>
+          <li><b>Press Install from zip...</b> and pick the file, or drop the zip on the window.</li>
+          <li><b>Check that it is switched on</b>, and that <b>Use mods</b> at the top is on too.</li>
+          <li><b>Put the mods in order</b> with the arrows. When two change the same thing, the one at the top wins.</li>
+          <li><b>Play with Remastered selected.</b> Original switches all mods off. You can also change mods while the game runs.</li>
+        </ol>
+        <a class="preview" href="/images/install-mods.jpg"><img src="/images/install-mods.jpg" width="1160" height="440" loading="lazy" alt="The Mods page with two installed mods, arrows to order them and a switch for each"></a>
+      </div>
+      <dl class="requirements guideList">
+        <div><dt>Turn a mod off</dt><dd>Use its switch on the Mods page. Nothing is deleted.</dd></div>
+        <div><dt>Remove a mod</dt><dd>Press <b>Open mods folder</b> and delete the folder with its name.</dd></div>
+        <div><dt>Update a mod</dt><dd>Remove the old one first. Otherwise the new one is added beside it, with a 2 after its name.</dd></div>
+      </dl>
+    </section>
+
+    <section id="help" class="wrap">
+      <div class="sectionHeading"><h2>If something does not work</h2></div>
+      <div class="questions">
+        <details><summary>The game does not appear in the library</summary><p>Its folder is probably one level too deep. <code>Remasters\ROSRemake\ROSRemake.exe</code> is right, <code>Remasters\ROSRemake\ROSRemake\ROSRemake.exe</code> is not. Move the files up, then press Refresh.</p></details>
+        <details><summary>The game does not start, or Windows asks for .NET</summary><p>Install the <a class="textLink" href="https://dotnet.microsoft.com/download/dotnet/10.0">.NET 10 Desktop Runtime</a> for x64 and try again.</p></details>
+        <details><summary>"There is nothing in this zip file that the game can use"</summary><p>The zip is not a mod for this game, or the real mod is another zip inside it. Unpack it once and install the zip you find there.</p></details>
+        <details><summary>My mod is installed but I see no difference</summary><p>Check that Remastered is selected, that Use mods and the mod itself are on, and that no mod above it changes the same thing. On the Quality page, "Draw the game on the graphics card" has to be on.</p></details>
+        <details><summary>How do I update the launcher or the game?</summary><p>Close everything, then unzip the new version over the old one. Your saves, settings and mods stay.</p></details>
+      </div>
+      <p class="guideNote">Still stuck? <a class="textLink" href="https://discord.gg/suM4QJ9Rt4">Ask on Discord</a> and say which step you are on.</p>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>Unofficial fan project. Not affiliated with Lucasfilm, Disney or Sony.</span>
+    <span><a href="/">Home</a> &nbsp; <a href="https://discord.gg/suM4QJ9Rt4">Discord</a> &nbsp; <a href="#top">Back to top</a></span>
+  </footer>
+</body>
+</html>
